@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+
+    {% include 'components/_style.html' %}
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+  <header>
+    {% include 'layout/navbar.html' %}
+  </header>
+
+  <main>
+    {% block main %}
+    {% endblock main %}
+  </main>
+    
+  
+    {% include 'layout/footer.html' %}
+
+</div>
+
+{% include 'components/_script.html' %}
+    
+</body>
+
+</html>

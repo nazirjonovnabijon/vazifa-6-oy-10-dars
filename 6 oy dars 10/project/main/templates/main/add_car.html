@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+{% block main %}
+<form method="post" , enctype="multipart/form-data">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit" class="btn btn-primary">
+        {% if '/update/' in request.path %}
+            UPDATE
+        {% else %}
+            SAVE
+        {% endif %}
+    </button>
+
+</form>
+{% endblock main %}
+
+</body>
+</html>
